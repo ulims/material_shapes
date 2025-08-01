@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/physics.dart';
-import 'package:material_shapes/material_shapes.dart';
+import 'package:material_new_shapes/material_new_shapes.dart';
 
 class ShapesPreview extends StatefulWidget {
   const ShapesPreview({super.key});
@@ -26,7 +26,7 @@ class _ShapesPreviewState extends State<ShapesPreview>
     (shape: MaterialShapes.arrow, title: 'Arrow'),
     (shape: MaterialShapes.fan, title: 'Fan'),
     (shape: MaterialShapes.diamond, title: 'Diamond'),
-    (shape: MaterialShapes.clamShell, title: 'Clammshell'),
+    (shape: MaterialShapes.clamShell, title: 'Clam shell'),
     (shape: MaterialShapes.pentagon, title: 'Pentagon'),
     (shape: MaterialShapes.gem, title: 'Gem'),
     (shape: MaterialShapes.verySunny, title: 'Very sunny'),
